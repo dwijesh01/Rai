@@ -5,7 +5,7 @@
    Formspree, Web3Forms or EmailJS (see README.md). Until then, this form
    only CHECKS the input and offers an "Open in email app" button.
    ========================================================== */
-const OWNER_EMAIL = 'shelirai@gmail.com';
+const OWNER_EMAIL = 'shelikimdangrai@gmail.com';
 
 function initContactForm() {
   const form = document.getElementById('contact-form');
